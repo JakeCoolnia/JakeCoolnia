@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1122"/><stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#8b5cf6"/>
+      <stop offset=".5" stop-color="#7cc6ff"/>
+      <stop offset=".75" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy="0" r=".6">
+      <stop offset="0" stop-color="#4f7dff" stop-opacity=".22"/><stop offset="1" stop-color="#4f7dff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+    <clipPath id="clip"><rect width="1280" height="360" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="360" fill="url(#sky)"/>
+    <rect width="1280" height="360" fill="url(#glow)"/>
+    <ellipse cx="640" cy="-610" rx="980" ry="690" fill="none" stroke="url(#arc)" stroke-width="26" stroke-opacity=".45" filter="url(#blur)"/>
+    <ellipse cx="640" cy="-610" rx="980" ry="690" fill="none" stroke="url(#arc)" stroke-width="3" filter="url(#soft)"/>
+    <ellipse cx="640" cy="-610" rx="980" ry="690" fill="none" stroke="#d8ecff" stroke-opacity=".7" stroke-width="1.2"/>
+    <svg x="588" y="112" width="104" height="104" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bedge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fb3ff"/><stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="bglow" cx=".5" cy=".5" r=".7">
+      <stop offset="0" stop-color="#4f7dff" stop-opacity=".28"/><stop offset="1" stop-color="#4f7dff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="23" fill="#07080c"/>
+  <rect width="100" height="100" rx="23" fill="url(#bglow)"/>
+  <rect x="2" y="2" width="96" height="96" rx="21" fill="none" stroke="url(#bedge)" stroke-width="3.5"/>
+  <rect width="100" height="100" rx="23" fill="url(#bsheen)"/>
+  <g fill="none" stroke="#000" stroke-opacity=".35" stroke-width="10" stroke-linecap="round" transform="translate(0 2)">
+    <path d="M39 25 V55 a11.5 11.5 0 0 1 -23 0"/><path d="M81 34 A18 18 0 1 0 81 66"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round">
+    <path d="M39 25 V55 a11.5 11.5 0 0 1 -23 0"/><path d="M81 34 A18 18 0 1 0 81 66"/>
+  </g>
+  <circle cx="81" cy="80" r="6" fill="#ffd23f"/></svg>
+    <text x="640" y="278" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="700" fill="#eef1f7" letter-spacing="-1">JC Labs</text>
+    <text x="640" y="320" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="23" fill="#a7afc0">Free, independent apps for the gear you already own</text>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="359" rx="22" fill="none" stroke="#222938"/>
+</svg>
