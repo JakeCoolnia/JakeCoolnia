@@ -30,6 +30,14 @@
     </td>
   </tr>
   <tr>
+    <td width="100" align="center"><a href="https://jclabs.pages.dev/twintap/"><img src="assets/twintap.png" width="72" alt="TwinTap icon"></a></td>
+    <td>
+      <a href="https://jclabs.pages.dev/twintap/"><b>TwinTap</b></a>&nbsp; <img src="https://img.shields.io/github/v/release/JakeCoolnia/TwinTap?label=&color=5865f2&style=flat-square" alt="Latest version" align="top"><br>
+      A clean, fast auto clicker for Windows. Any speed, any button, at the cursor or a fixed spot, with a hotkey that works in any program. One 60 KB file, nothing to install.<br>
+      <sub><a href="https://github.com/JakeCoolnia/TwinTap/releases/latest">Download</a>&nbsp;·&nbsp;<a href="https://jclabs.pages.dev/twintap/">Website</a>&nbsp;·&nbsp;<a href="https://github.com/JakeCoolnia/TwinTap-source">Source code</a>&nbsp;·&nbsp;Windows 10 and 11</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="100" align="center"><a href="https://jclabs.pages.dev/chillplus/"><img src="assets/chillplus.png" width="72" alt="Chill+ icon"></a></td>
     <td>
       <a href="https://jclabs.pages.dev/chillplus/"><b>Chill+</b></a>&nbsp; <img src="https://img.shields.io/github/v/release/JakeCoolnia/ChillPlus?label=&color=0a6ea8&style=flat-square" alt="Latest version" align="top"><br>
